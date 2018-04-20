@@ -1,4 +1,5 @@
-| description | campaign | source | medium | adg | creative | code |
-| --- | --- | --- | --- | --- | --- | --- |
-| Borrow a wheelchair proof of concept | General Fund Appeal (as it’s general income) | Mobility Aids (as the link is on the Mobility Aids site) | Internal (the standard code, shared for e.g. blogs, homepage promo links) | BRC Site_Manvers_Leicester (‘BRC Site’ is standard, then hub and spoke) | Donate Landing_Borrow a Wheelchair donate (as that’s what the CTA is) | ?? (TBC) |
-|  |  |  |  |  |  |  |
+| description | campaign | source | medium | adg | creative | code | link | notes |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Borrow a wheelchair proof of concept | General Fund Appeal (as it’s general income) | Mobility Aids (as the link is on the Mobility Aids site) | Internal (the standard code, shared for e.g. blogs, homepage promo links) | BRC Site_Manvers_Leicester (‘BRC Site’ is standard, then hub and spoke) | Donate Landing_Borrow a Wheelchair donate (as that’s what the CTA is) | ?? (TBC) | --- | --- |
+| Aviva promoting CRV (example) | Community%20Reserve%20Volunteers | Aviva | Unknown | Staff | Volunteering_CRV | 162203 | [Tracked URL](https://reserves.redcross.org.uk?utm_campaign=Community%20Reserve%20Volunteers&utm_source=Aviva&utm_medium=Unknown&utm_content=Volunteering_CRV&utm_term=162203_Staff&c_name=Community%20Reserve%20Volunteers&c_source=Aviva&c_medium=Unknown&c_creative=Volunteering_CRV&c_code=162203&adg=Staff) | P:\Fundraising2\Digital fundraising\Website\Tracking\2018 04 CRV links for Aviva.xlsx |
+|  |  |  |  |  |  |  |  |  |
