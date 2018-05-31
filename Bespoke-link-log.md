@@ -4,9 +4,3 @@
 | Aviva promoting CRV (example) | Community%20Reserve%20Volunteers | Aviva | Unknown | Staff | Volunteering_CRV | 162203 | [Tracked URL](https://reserves.redcross.org.uk?utm_campaign=Community%20Reserve%20Volunteers&utm_source=Aviva&utm_medium=Unknown&utm_content=Volunteering_CRV&utm_term=162203_Staff&c_name=Community%20Reserve%20Volunteers&c_source=Aviva&c_medium=Unknown&c_creative=Volunteering_CRV&c_code=162203&adg=Staff) | P:\Fundraising2\Digital fundraising\Website\Tracking\2018 04 CRV links for Aviva.xlsx |
 | CTA proof of concept, for SMEs | Volunteering | Outlook | Email | SME_Fast%20Signs | Volunteering_CTA_Copy%201_Sign%20up | 163518 | [Tracked URL](https://www.redcross.org.uk/campaigns/join-call-to-action?utm_campaign=Volunteering&utm_source=Outlook&utm_medium=Email&utm_content=Volunteering_CTA_Copy%201_Sign%20up&utm_term=163518_SME_Fast%20Signs&c_name=Volunteering&c_source=Outlook&c_medium=Email&c_creative=Volunteering_CTA_Copy%201_Sign%20up&c_code=163518&adg=SME_Fast%20Signs) | P:\Fundraising2\Digital fundraising\Website\Tracking\2018 04 SME for Call to Action poc for links.xlsx |
 | LinkedIn ads for new Moorgate RCT office | First%20Aid | LinkedIn | Social%20Ad | Safety%20Officers | Sponsored%20Content_Moorgate%20Launch_Graphic%20Quality | 162204 | [Tracked URL](https://www.redcrossfirstaidtraining.co.uk/Where-we-train/London/Moorgate.aspx?utm_campaign=First%20Aid&utm_source=LinkedIn&utm_medium=Social%20Ad&utm_content=Sponsored%20Content_Moorgate%20Launch_Graphic%20Quality&utm_term=162204_Safety%20Officers) | P:\Fundraising2\Digital fundraising\Website\Tracking\2018 05 RCT Moorgate LinkedIn ads.xlsx |
-
-utm_content
-Sponsored%20Content_Moorgate_Graphic%20Quality
-Sponsored+Content_Moorgate_Photo+Quality
-Sponsored+Content_Moorgate_Graphic+Convenience
-Sponsored+Content_Moorgate_Photo+Convenience
