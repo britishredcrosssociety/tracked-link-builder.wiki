@@ -34,14 +34,14 @@ https://github.com/SWannell/tracked-link-builder/issues/30
 ### Loathe
 
 * [1] It can be difficult to copy the generated URL. (can't right-click to copy, highlighting doesn't work, try to Ctrl+C but doesn't copy)
-https://github.com/SWannell/tracked-link-builder/issues/20
+https://github.com/SWannell/tracked-link-builder/issues/31
 
 ### L...other
 
 * [1] Remind people to not use aliases in tracked links (training?)
 https://github.com/SWannell/tracked-link-builder/issues/23
 * Qual user testing - trial with new users, observe as they make links
-https://github.com/SWannell/tracked-link-builder/issues/20
+https://github.com/SWannell/tracked-link-builder/issues/32
 * ~~CHECK: do people just put "donate" in CTA?~~
 * CHECK: do people just use "Other" campaign, rather than existing 'blog' options?
 https://github.com/SWannell/tracked-link-builder/issues/30
