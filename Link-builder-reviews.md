@@ -14,7 +14,8 @@
 * PPC tracking templates
 2 * Insta story category, vs bio links (ads + not)
 2 * RE offline campaigns, last question about CTA to be amended to refer to creative
-2 * Dates for social posts? Blogs? Emails? OR link repository e.g. month+year for social ads/protracted offline, could change field (i.e. date, blog post title).  Reqs = unique per channel; can easily ID what the content was from the link copy. 
+2 * Dates for social posts? Blogs? Emails? OR link repository e.g. month+year for social ads/protracted offline, could change field (i.e. date, blog post title).  Reqs = unique per channel; can easily ID what the content was from the link copy.
+2 * Could we have a master list of links created and the URLs they point to?
 1 * More audience options e.g. non-BRC social posts for influencer, corporate partner, charity, media, other.
 * Too many 'link from our site' options. "Blog" categories are: unhelpful, not used, soon to be deprecated, people just use "Other"?
 
